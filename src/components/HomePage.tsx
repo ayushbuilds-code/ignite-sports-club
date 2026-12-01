@@ -3,7 +3,6 @@ import { ArrowRight, ArrowLeft, ArrowUpRight, Calendar, MapPin } from 'lucide-re
 import { UPCOMING_EVENT, PREVIOUS_EVENTS } from '../data/igniteData';
 import { downloadIcs } from '../utils/calendarExport';
 import igniteLogo from '../assets/ignite-logo.jpg';
-import { MembersSection } from './MembersSection';
 
 const FACILITIES = [
   { name: 'OLYMPIC-STANDARD TURF ARENA', tag: 'Football Venue', detail: 'FIFA-certified floodlit pitch' },
@@ -315,9 +314,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onExploreSports }) => {
           </div>
         </div>
       </section>
-
-      {/* Club Members */}
-      <MembersSection />
 
       {/* Contact & Footer */}
       <footer id="contact" className="ig-footer">
